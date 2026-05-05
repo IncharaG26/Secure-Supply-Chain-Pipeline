@@ -1,0 +1,63 @@
+{
+  "reportSchema": "1.1",
+  "scanInfo": {
+    "engineVersion": "9.0.9",
+    "dataSource": [{ "name": "NVD CVE Checked", "timestamp": "2024-01-01T00:00:00.000Z" }]
+  },
+  "projectInfo": {
+    "name": "secure-supply-chain",
+    "reportDate": "2024-01-01T00:00:00.000Z",
+    "credits": {}
+  },
+  "dependencies": [
+    {
+      "fileName": "flask-1.0.0",
+      "filePath": "/site-packages/flask",
+      "vulnerabilities": [
+        {
+          "name": "CVE-2018-1000656",
+          "severity": "HIGH",
+          "description": "Flask before 0.12.3 is affected by: Denial of Service. The impact is: DoS via crafted JSON data."
+        }
+      ]
+    },
+    {
+      "fileName": "requests-2.19.0",
+      "filePath": "/site-packages/requests",
+      "vulnerabilities": [
+        {
+          "name": "CVE-2018-18074",
+          "severity": "MEDIUM",
+          "description": "The Requests library sends an HTTP Authorization header to an http URI upon receiving a same-hostname https-to-http redirect."
+        }
+      ]
+    },
+    {
+      "fileName": "Werkzeug-0.14.1",
+      "filePath": "/site-packages/werkzeug",
+      "vulnerabilities": [
+        {
+          "name": "CVE-2019-14806",
+          "severity": "HIGH",
+          "description": "Werkzeug 0.15.4 and earlier has insufficient debugger PIN randomness."
+        },
+        {
+          "name": "CVE-2023-25577",
+          "severity": "HIGH",
+          "description": "Werkzeug multipart data parsing can cause resource exhaustion."
+        }
+      ]
+    },
+    {
+      "fileName": "Jinja2-2.10",
+      "filePath": "/site-packages/jinja2",
+      "vulnerabilities": [
+        {
+          "name": "CVE-2019-10906",
+          "severity": "HIGH",
+          "description": "In Jinja2 before 2.10.1, str.format_map allows a sandbox escape."
+        }
+      ]
+    }
+  ]
+}
